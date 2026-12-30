@@ -5,18 +5,12 @@ A tech enthusiast and problem-solver from Greece, moving into cybersecurity.
 
 - 🛡️ Completing an **MSc in Cybersecurity** (expected June 2027), focused on hands-on security.
 - 🔭 Background: 7+ years in web development and automation, plus earlier IT administration.
-- 🧪 Building a security portfolio from my home lab — **[see it here](https://github.com/antoniougit/security-portfolio)**.
+- 🧪 Building a security portfolio from my home lab - **[see it here](https://github.com/antoniougit/security-portfolio)**.
 - 🌱 Currently sharpening penetration testing, Linux and detection skills.
 
 ## Languages and Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,php,mysql,python,linux,bash" alt="Languages and tools" />
-</p>
-
-## Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=antoniougit&show_icons=true&theme=github_dark&hide_rank=true&hide=contribs&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=antoniougit&theme=github-dark-blue&hide_border=true&mode=weekly" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,php,mysql,python,linux,bash" alt="Languages and tools" />
 </p>
 
 ## 🌐 Connect with Me

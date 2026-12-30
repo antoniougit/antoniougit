@@ -1,40 +1,16 @@
-# Hi 👋, I'm George
-A tech-enthusiast and problem-solver from Greece
+# Hey, I'm George
+A tech enthusiast and problem-solver from Greece, moving into cybersecurity.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=antoniougit&label=Profile%20views&color=0e75b6&style=flat)
 
-- 🔭 I’m currently working as an Engineering Team Lead in Digital Marketing.  
-- 🌱 At the same time, I’m practicing Front-End development again to keep myself relevant.
+- 🛡️ Completing an **MSc in Cybersecurity** (expected June 2027), focused on hands-on security.
+- 🔭 Background: 7+ years in web development and automation, plus earlier IT administration.
+- 🧪 Building a security portfolio from my home lab — **[see it here](https://github.com/antoniougit/security-portfolio)**.
+- 🌱 Currently sharpening penetration testing, Linux and detection skills.
 
 ## Languages and Tools
 <p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg" alt="HTML5" width="40" height="40" />
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CSS.svg" alt="CSS3" width="40" height="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/React-Dark.svg" alt="React" width="40" height="40" />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/NodeJS-Dark.svg" alt="Node.js" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" />
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/PHP-Dark.svg" alt="PHP" width="40" height="40" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Python-Dark.svg" alt="Python" width="40" height="40" />
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Photoshop.svg" alt="Photoshop" width="40" height="40" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,php,mysql,python,linux,bash" alt="Languages and tools" />
 </p>
 
 ## Stats
